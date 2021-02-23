@@ -19,6 +19,15 @@
 | amount | number | 金额卢比（精确到后两位小数）| True
 | timestamp|int64| 请求时间戳（精确到毫秒）| True
 | sign|string|请求签名,固定字符串格式'merchantId=1001&merchantOrderId=1000&amount=100.00&secretKey'进行MD5加密,注意金额带两位小数| True
+| payType|int32| 支付模式 0 web 1 paymentLink （固定填 1）| True
+| notifyUrl|string| 异步通知地址（若不传，已后台设置为准）| True
+| callbackUrl|string| 同步回调地址| True
+| firstName|string| 用户名字| True
+| lastName|string| 用户姓| True
+| firstName|string| 用户名字| True
+| mobile|string| 用户电话| True
+| remark|string| 订单说明| True
+| email|string| 用户邮箱| True
 
 
 
