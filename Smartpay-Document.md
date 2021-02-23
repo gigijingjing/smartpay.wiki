@@ -29,5 +29,21 @@
 | remark|string| 订单说明| True
 | email|string| 用户邮箱| True
 
+**Request-example:**
 
+curl -X POST -H 'Content-Type: application/json; charset=utf-8'  -i http://www.smartpay.in/aggregate/order/submit --data '{
+	"merchantId":570,
+	"merchantOrderId":"4",
+	"amount":979,
+	"timestamp":1611226213705,
+	"sign":"bd73qv",
+	"payType":121,
+	"notifyUrl":"www.angie-kassulke.co",
+	"callbackUrl":"www.angie-kassulke.co",
+	"firstName":"dessie.strosin",
+	"lastName":"dessie.strosin",
+	"mobile":"1-205-361-9422",
+	"remark":"3sto5g",
+	"email":"emogene.romaguera@yahoo.com"
+}'
 
