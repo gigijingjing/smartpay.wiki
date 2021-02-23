@@ -44,6 +44,6 @@ curl -X POST -H 'Content-Type: application/json; charset=utf-8'  -i http://www.s
 	"lastName":"dessie.strosin",
 	"mobile":"1-205-361-9422",
 	"remark":"3sto5g",
-	"email":"emogene.romaguera@yahoo.com"
+	"email":"test001@gmail.com"
 }'
 
